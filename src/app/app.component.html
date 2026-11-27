@@ -1,0 +1,123 @@
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="logo"><span>NM</span><small>NARCIRIS MENA</small></a>
+    <nav>
+      @for (l of nav; track l.href) { <a [href]="l.href">{{ l.label }}</a> }
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="inicio" class="hero">
+    <p class="eyebrow">01 / INICIO</p>
+    <div class="hero-grid">
+      <div>
+        <h1 class="hand">Portafolio</h1>
+        <h2 class="nombre hand">Narciris Mena</h2>
+        <p class="rol">DESARROLLADORA BACKEND</p>
+        <p class="lema">La lógica detrás de<br>las buenas ideas.</p>
+        <div class="btns">
+          <a href="#portafolio" class="btn solid">Ver mis proyectos ↗</a>
+          <a [href]="cvUrl" download class="btn ghost">Descargar CV ↓</a>
+        </div>
+        <p class="meta">Medellín, Colombia · Siempre aprendiendo</p>
+      </div>
+      <div>
+        <div class="code">
+          <div class="code-bar"><span>narciris / backend</span><i></i></div>
+          <pre><span class="c">// De una idea a una solución</span>
+const desarrolladora = &#123;
+  <span class="k">nombre:</span> <span class="s">"Narciris Mena"</span>,
+  <span class="k">enfoque:</span> <span class="s">"Backend"</span>,
+  <span class="k">stack:</span> [
+    <span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,
+    <span class="s">"Laravel"</span>, <span class="s">"Docker"</span>
+  ],
+  <span class="k">curiosidad:</span> <span class="s">"sin límites"</span>
+&#125;;</pre>
+        </div>
+        <div class="tag">APIs REST / BASES DE DATOS / BACKEND</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portafolio" class="sec">
+    <p class="eyebrow">02 / PORTAFOLIO</p>
+    <div class="head-row">
+      <h2 class="h2">Mis proyectos</h2>
+      <span class="count">04 PROYECTOS</span>
+    </div>
+    <p class="sub">Ideas que se convierten en sistemas. Una selección de lo que he construido.</p>
+    <div class="cards">
+      @for (p of proyectos; track p.n) {
+        <article class="card">
+          <div class="card-top">
+            <span class="num">{{ p.n }}</span>
+            <div><small>{{ p.tags }}</small><h3>{{ p.titulo }}</h3></div>
+            <em>PROYECTO / {{ p.n }}</em>
+          </div>
+          <div class="card-body">
+            <h4>{{ p.nombre }}</h4>
+            <p>{{ p.desc }}</p>
+            <small class="stack">{{ p.stack }}</small>
+            <div class="card-foot">
+              <a [href]="p.url" target="_blank" rel="noopener">Ver proyecto ↗</a>
+              <small>{{ p.n }} / 04</small>
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section id="acerca" class="sec">
+    <p class="eyebrow">03 / ACERCA DE MÍ</p>
+    <div class="about">
+      <div class="about-card">
+        <small>Un poco de mí</small>
+        <p class="hand">Curiosidad para aprender.<br>Lógica para construir.</p>
+        <span class="hand firma">Narciris Mena</span>
+      </div>
+      <div>
+        <h2 class="h2">¿Quién soy?</h2>
+        <p class="txt">Soy Narciris Mena, desarrolladora backend. Mi enfoque está en la lógica, los datos y las APIs que hacen posibles las aplicaciones.</p>
+        <p class="txt">Este espacio reúne mis proyectos, mi formación y lo que sigo aprendiendo en el camino.</p>
+        <div class="chips">@for (c of chips; track c) { <span>{{ c }}</span> }</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv" class="sec">
+    <p class="eyebrow">04 / CV</p>
+    <h2 class="h2">Formación y experiencia</h2>
+    <div class="two">
+      <div>
+        <h3 class="h3">Formación</h3>
+        <div class="list">@for (f of formacion; track f.t) { <div><b>{{ f.t }}</b><small>{{ f.d }}</small></div> }</div>
+      </div>
+      <div>
+        <h3 class="h3">Experiencia y logros</h3>
+        <div class="list">@for (e of experiencia; track e.t) { <div><b>{{ e.t }}</b><small>{{ e.d }}</small></div> }</div>
+      </div>
+    </div>
+    <h3 class="h3 mt">Habilidades</h3>
+    <div class="skills">@for (h of habilidades; track h) { <span>{{ h }}</span> }</div>
+    <div class="cv-foot">
+      <small>Mi recorrido, en un solo lugar.</small>
+      <a [href]="cvUrl" download class="btn solid">Descargar CV completo ↓</a>
+    </div>
+  </section>
+
+  <section id="contacto" class="sec">
+    <p class="eyebrow">05 / CONTACTO</p>
+    <h2 class="h2 hand">¿Construimos algo juntos?</h2>
+    <p class="sub">Encuéntrame aquí</p>
+    <div class="contact">
+      <div><small>EMAIL</small><a [href]="'mailto:' + contacto.email">{{ contacto.email }} ↗</a></div>
+      <div><small>GITHUB</small><a [href]="contacto.github" target="_blank" rel="noopener">{{ contacto.github.replace('https://', '') }} ↗</a></div>
+      <div><small>LINKEDIN</small><a [href]="contacto.linkedin" target="_blank" rel="noopener">{{ contacto.linkedin.replace('https://www.', '') }} ↗</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot"><span>NM / Narciris Mena</span><span>PORTAFOLIO BACKEND</span></footer>
