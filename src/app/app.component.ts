@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
 
-// ✏️ Edita aquí tus datos reales
 const CONTACTO = {
-  email: 'tu-correo@gmail.com',
-  github: 'https://github.com/tu-usuario',
-  linkedin: 'https://www.linkedin.com/in/tu-nombre',
+  email: 'narciris.tech@gmail.com',
+  github: 'https://github.com/SoyNar',
+  linkedin: 'https://www.linkedin.com/in/narcirismena/',
 };
 
 @Component({
@@ -15,7 +14,7 @@ const CONTACTO = {
 })
 export class AppComponent {
   contacto = CONTACTO;
-  cvUrl = 'cv.pdf'; // coloca tu CV en la carpeta /public con este nombre
+  cvUrl = 'cv/cv.pdf'; 
 
   nav = [
     { label: 'Inicio', href: '#inicio' },
@@ -25,11 +24,11 @@ export class AppComponent {
   ];
 
   proyectos = [
-    { n: '01', tags: 'Java / REST', titulo: 'Gestión automotriz', nombre: 'Sistema de taller', desc: 'Una solución backend para la gestión de un taller.', stack: 'Spring Boot · MySQL · REST', url: '#' },
-    { n: '02', tags: 'PHP / Laravel', titulo: 'Gestión de personas', nombre: 'Plataforma de RR. HH.', desc: 'Una plataforma para organizar procesos de recursos humanos.', stack: 'Laravel · Docker · Permisos', url: '#' },
-    { n: '03', tags: 'Laravel / Pagos', titulo: 'Pagos digitales', nombre: 'Plataforma de rifas y pagos', desc: 'Un proyecto que conecta rifas y pagos en un solo lugar.', stack: 'Laravel · MercadoPago · Docker Compose', url: '#' },
-    { n: '04', tags: 'Java / API', titulo: 'Servicios financieros', nombre: 'API bancaria Luma Bank', desc: 'Una API bancaria con autenticación y documentación.', stack: 'Spring Boot · JWT · Swagger', url: '#' },
-  ];
+{ n: '01', tags: 'Full Stack', titulo: 'Gestión de citas', nombre: 'TuTaller', desc: 'Una app para que los usuarios gestionen sus citas en talleres de forma digital.', stack: 'HTML · Bootstrap · JavaScript · Spring Boot', url: 'https://soynar.github.io/tuTallerPuntoCom/', img: 'img/tutaller.png', repo:'https://github.com/SoyNar/tutallerPuntoComBackend' },
+{ n: '02', tags: 'JavaScript / Web', titulo: 'Apuntes de matemáticas', nombre: 'Plataforma de apuntes universitarios', desc: 'Apuntes de cálculo diferencial, geometría vectorial y física para estudiantes universitarios.', stack: 'HTML · CSS · JavaScript', url: 'https://apuntes-math.narcirismena.com/',img:'img/apuntes.png' ,repo:'https://github.com/SoyNar/radiacionPotenciaNuclear'},
+{ n: '03', tags: 'Go / Agente', titulo: 'Migración de código', nombre: 'Agente de migración PHP', desc: 'Un agente en Go que ayuda a migrar aplicaciones de PHP 7 a PHP 8.', stack: 'Go', url: 'https://github.com/SoyNar/agenteGolang' },
+{ n: '04', tags: 'JS / Spring Boot', titulo: 'Planificador universitario', nombre: 'KayosPlanner', desc: 'Una aplicación para planificar tu semestre: organiza tus materias, detecta choques de horario y te apoya con IA.', stack: 'JavaScript · Bootstrap · Spring Boot · JWT · IA', url: 'https://kayrosplannerpage.narcirismena.com/',img:'img/kayos.png' },
+];
 
   formacion = [
     { t: 'Ingeniería de Sistemas', d: 'Universidad de Antioquia · en curso' },

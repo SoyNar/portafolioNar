@@ -57,12 +57,19 @@ const desarrolladora = &#123;
             <em>PROYECTO / {{ p.n }}</em>
           </div>
           <div class="card-body">
+            @if (p.img) {
+  <img class="thumb" [src]="p.img" [alt]="'Captura de ' + p.nombre">
+}
             <h4>{{ p.nombre }}</h4>
             <p>{{ p.desc }}</p>
             <small class="stack">{{ p.stack }}</small>
             <div class="card-foot">
-              <a [href]="p.url" target="_blank" rel="noopener">Ver proyecto ↗</a>
-              <small>{{ p.n }} / 04</small>
+<div class="links">
+  <a [href]="p.url" target="_blank" rel="noopener">Ver proyecto ↗</a>
+  @if (p.repo) {
+    <a [href]="p.repo" target="_blank" rel="noopener" class="repo">Código ↗</a>
+  }
+</div>              <small>{{ p.n }} / 04</small>
             </div>
           </div>
         </article>

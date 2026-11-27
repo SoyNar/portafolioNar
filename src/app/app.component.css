@@ -89,3 +89,18 @@ h1{font-size:clamp(64px,9vw,104px);line-height:1;margin-top:8px}
   .card-body{padding:20px}
   .h2{font-size:30px}
 }
+
+.thumb{width:100%;height:140px;object-fit:cover;object-position:top;border-radius:3px;margin-bottom:18px;border:1px solid #26333d}
+.skills span{transition:background .2s,color .2s,transform .2s;cursor:default}
+.skills span:hover{background:var(--accent);color:#14191c;transform:translateY(-3px)}
+/* Etiquetas de "¿Quién soy?" */
+.chips span{transition:background .2s,color .2s}
+.chips span:hover{background:var(--accent);color:#14191c}
+
+/* Tarjetas de proyectos */
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+
+.links{display:flex;gap:20px}
+.links .repo{color:var(--muted)}
+.links .repo:hover{color:var(--accent)}
